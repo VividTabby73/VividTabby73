@@ -1,16 +1,19 @@
-## Hi there 👋
+# Howdy, I'm VividTabby73
 
-<!--
-**VividTabby73/VividTabby73** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+There is always a bug. Data scientist.
 
-Here are some ideas to get you started:
+I'm a data scientist. Minimal code, maximal vibes. Writing from Sofia Bulgaria.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## A few things about me
+
+- 📍 Based in Sofia Bulgaria
+- 🔭 Currently building a tool that scratches my own itch
+
+## Interests
+
+- distributed systems
+- CLI design
+
+## Things I build with
+
+- C++, SQL & PostgreSQL, Swift & iOS, Python & SQL, Python, Go & Rust, Java & Kotlin
